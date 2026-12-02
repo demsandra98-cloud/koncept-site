@@ -95,11 +95,12 @@ nav .tel{font-weight:800;font-size:14px;padding:9px 16px;background:var(--red);c
 .mosaic figure:hover img,.gal figure:hover img{filter:grayscale(0) contrast(1);transform:scale(1.06)}
 figcaption{position:absolute;left:0;bottom:0;padding:7px 11px;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff}
 .m1{grid-column:1/5;grid-row:1/4}.m2{grid-column:5/7;grid-row:1/3}.m3{grid-column:5/7;grid-row:3/5}.m4{grid-column:1/3;grid-row:4/6}.m5{grid-column:3/5;grid-row:4/6}.m6{grid-column:5/7;grid-row:5/6}
-.objs{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--black);margin-top:6px}
-.objs div{padding:18px 18px 0 0}
-.objs b{display:block;font-size:clamp(26px,3.2vw,54px);font-weight:800;letter-spacing:-.04em;line-height:1}
-.objs small{display:block;margin-top:8px;font-size:12px;font-weight:600;color:var(--gray);max-width:28ch}
-@media(max-width:900px){#about{grid-template-columns:1fr}.objs{grid-template-columns:1fr 1fr}}
+.objs{grid-column:1/-1;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;border-top:2px solid var(--black);margin-top:6px}
+.objs div{padding:12px 0 0}
+.objs b{display:block;font-size:clamp(18px,2.1vw,34px);font-weight:800;letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.objs small{display:block;margin-top:6px;font-size:11px;font-weight:600;color:var(--gray);line-height:1.25}
+@media(max-width:900px){#about{grid-template-columns:1fr}.objs{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:500px){.objs{grid-template-columns:repeat(2,1fr)}}
 
 /* ===== 02 ВОЗМОЖНОСТИ ===== */
 #cap{background:var(--black);position:relative}
@@ -335,10 +336,10 @@ body.shot nav,body.shot .pager,body.shot #bar{display:none}
   <div>
     <div class="label rv"><b>01</b> О нас</div>
     <h2 class="rv d1">Работаем там, где <em>цена ошибки высока</em></h2>
-    <p class="lead rv d2">Полный цикл: проект, производство, монтаж и исполнительная документация. Собственный цех — 30 человек, проектная группа с СРО, партнёрские мощности под пиковые нагрузки.</p>
+    <p class="lead rv d2">Полный цикл: проект, производство, монтаж и исполнительная документация. Собственный цех 30 сотрудников, проектная группа с СРО, партнёрские мощности под пиковые нагрузки.</p>
     <div class="facts rv d3">
       <div><b>17</b><small>лет на рынке</small></div>
-      <div><b>30</b><small>человек на собственном производстве</small></div>
+      <div><b>30</b><small>сотрудников на собственном производстве</small></div>
       <div><b>1</b><small>одно окно: от идеи до монтажа</small></div>
     </div>
   </div>
